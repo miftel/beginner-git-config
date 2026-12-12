@@ -1,0 +1,17 @@
+# Global ignore list, wired up through core.excludesFile.
+
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.local
+*.log
+build/
+dist/

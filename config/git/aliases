@@ -1,0 +1,14 @@
+# Short aliases included from ~/.gitconfig.
+# Your own [alias] entries still take precedence over these.
+
+[alias]
+	st = status --short --branch
+	sw = switch
+	co = checkout
+	br = branch --sort=-committerdate
+	cm = commit --message
+	amend = commit --amend --no-edit
+	unstage = restore --staged
+	last = log -1 --stat
+	graph = log --oneline --graph --decorate --all
+	aliases = config --get-regexp ^alias\.
